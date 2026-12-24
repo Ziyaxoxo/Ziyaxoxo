@@ -8,7 +8,7 @@ I'm **Faiha**, a CSE student who enjoys messing around with code, building rando
 
 Lately I've been playing around with **AI, LLMs, backend systems and C++**.
 
-I also happen to have solved **900+ problems** across CodeChef and LeetCode and I'm currently a **2-Star CodeChef** programmer.
+I also happen to have solved **1000+ problems** across competitive programming platforms and I'm currently a **2-Star CodeChef** programmer.
 
 <h4>🐰 I like building things and figuring out how they work.</h4>
 
